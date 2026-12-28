@@ -1,6 +1,6 @@
-<p align="center">
-  <img src="./header.svg" width="100%" alt="Zk Rana, Developer and Owner of MuRu Guard" />
-</p>
+<h1 align="center">✨ Zk Rana ✨</h1>
+
+<h3 align="center">🛡️ Developer &amp; Owner of MuRu Guard</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=800&center=true&vCenter=true&width=650&lines=Developer+%26+Owner+of+MuRu+Guard+%F0%9F%9B%A1%EF%B8%8F;React+%7C+Next.js+Engineer;Building+Secure%2C+Modern+Web+Applications;Always+Learning+New+Tech" alt="Typing introduction" />
@@ -81,8 +81,4 @@ I'm a passionate **developer from Bangladesh 🇧🇩** and the **developer and 
 
 <p align="center">
   <b>⭐ Thanks for visiting! Let's build something secure and beautiful together.</b>
-</p>
-
-<p align="center">
-  <img src="./footer.svg" width="100%" alt="" />
 </p>
