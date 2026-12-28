@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=210&section=header&text=Zk%20Rana&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Developer%20%26%20Owner%20of%20MuRu%20Guard&descAlignY=58&descSize=20" width="100%" alt="Zk Rana, Developer and Owner of MuRu Guard" />
+  <img src="./header.svg" width="100%" alt="Zk Rana, Developer and Owner of MuRu Guard" />
 </p>
 
 <p align="center">
@@ -74,7 +74,6 @@ I'm a passionate **developer from Bangladesh 🇧🇩** and the **developer and 
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=zkrana&show_icons=true&theme=tokyonight&hide_border=true" height="170" alt="GitHub stats" />
   <img src="https://streak-stats.demolab.com/?user=zkrana&theme=tokyonight&hide_border=true" height="170" alt="GitHub streak" />
 </p>
 
@@ -85,5 +84,5 @@ I'm a passionate **developer from Bangladesh 🇧🇩** and the **developer and 
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" width="100%" alt="" />
+  <img src="./footer.svg" width="100%" alt="" />
 </p>
