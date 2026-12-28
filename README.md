@@ -69,6 +69,11 @@ I'm a passionate **developer from Bangladesh 🇧🇩** and the **developer and 
 ## 📊 GitHub Analytics
 
 <p align="center">
+  <a href="https://github.com/zkrana?tab=repositories"><img src="https://img.shields.io/github/stars/zkrana?affiliations=OWNER&style=for-the-badge&logo=github&label=Total%20Stars&color=f59e0b" alt="Total GitHub stars" /></a>
+  <a href="https://github.com/zkrana?tab=followers"><img src="https://img.shields.io/github/followers/zkrana?style=for-the-badge&logo=github&label=Followers&color=2563eb" alt="GitHub followers" /></a>
+</p>
+
+<p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=zkrana&show_icons=true&theme=tokyonight&hide_border=true" height="170" alt="GitHub stats" />
   <img src="https://streak-stats.demolab.com/?user=zkrana&theme=tokyonight&hide_border=true" height="170" alt="GitHub streak" />
 </p>
